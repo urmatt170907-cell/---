@@ -1,0 +1,246 @@
+:root {
+    --theme-color: #6a11cb;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background: color-mix(in srgb, var(--theme-color), #f4f4f4 85%);
+    transition: background 0.5s ease;
+}
+
+.header {
+    background: linear-gradient(
+            135deg,
+            var(--theme-color),
+            color-mix(in srgb, var(--theme-color), black 25%)
+    );
+    transition: background 0.5s ease;
+}
+.footer {
+    background: var(--theme-color);
+    transition: background 0.5s ease;
+}
+
+
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+.card:hover h3, .card:hover p {
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px);
+    width: 280px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-overlay h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+
+.card p {
+    padding: 0 10px 15px;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* градиент для современного вида */
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1.1rem;
+}
+
+
+.card-image {
+    position: relative;
+    width: 300px;
+    height: 420px;
+    border-radius: 22px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+            to top,
+            rgba(0,0,0,0.8),
+            rgba(0,0,0,0.15)
+    );
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    color: #fff;
+    z-index: 2;
+}
+
+.card-overlay h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.card-overlay p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.card-image:hover {
+    transform: translateY(-10px) scale(1.04);
+    box-shadow: 0 22px 50px rgba(0,0,0,0.65);
+}
+.theme-gray {
+    --card-color: #2e2e2e;
+}
+
+.theme-green {
+    --card-color: #1f7a4d;
+}
+
+.theme-red {
+    --card-color: #b11226;
+}
+
+.characters {
+    padding: 60px 20px;
+    background: #f8f8f8;
+}
+
+.characters h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.characters-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.character-card {
+    width: 220px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.character-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.character-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.character-card h3 {
+    margin: 10px 0 5px;
+}
+
+.character-card p {
+    font-size: 0.9rem;
+    padding: 0 10px 15px;
+    color: #555;
+}
